@@ -2,6 +2,5 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "installCommand": "echo 'Зависимости (Flutter SDK + pub get) устанавливает scripts/vercel-build.sh'",
   "buildCommand": "bash scripts/vercel-build.sh",
-  "outputDirectory": "build/web",
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "outputDirectory": "build/web"
 }
