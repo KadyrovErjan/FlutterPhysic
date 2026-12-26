@@ -1,0 +1,27 @@
+name: newton_lab
+description: "Лаборатория третьего закона Ньютона: три 2D-симуляции на Flutter Canvas."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Literata
+      fonts:
+        - asset: assets/fonts/Literata.ttf
+    - family: Golos Text
+      fonts:
+        - asset: assets/fonts/GolosText.ttf

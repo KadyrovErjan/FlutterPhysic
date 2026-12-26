@@ -1,0 +1,12 @@
+{
+    "name": "Лаборатория третьего закона",
+    "short_name": "Ньютон",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#F4EFE4",
+    "theme_color": "#1D1C19",
+    "description": "Третий закон Ньютона на канвасе: три интерактивных 2D-опыта.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": []
+}
